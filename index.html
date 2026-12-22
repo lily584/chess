@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Master</title>
+    <link rel="stylesheet" href="script.css">
+
+
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>♟ Chess Master</h1>
+            <p>Challenge your mind. Master the game.</p>
+        </header>
+
+        <div class="game">
+            <div class="info">
+                <h2 id="turn">White's Turn</h2>
+                <p id="status">Choose a piece to start playing.</p>
+            </div>
+
+            <div id="board" class="board"></div>
+
+            <div class="buttons">
+                <button onclick="undoMove()">↶ Undo</button>
+                <button onclick="restartGame()">⟳ Restart</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Chess Master © 2026</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.min.js"></script>
+    <script src="script.js"></script>
+
+
+
+    
+
+</body>
+</html>
